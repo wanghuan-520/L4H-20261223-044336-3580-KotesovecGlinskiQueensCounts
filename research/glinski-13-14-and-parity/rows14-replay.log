@@ -1,0 +1,15 @@
+Using checked Rows14Part0
+Checking Rows14Part1
+Checking Rows14Part2
+Checking Rows14Part3
+Checking Rows14Part4
+Checking Rows14Part5
+Checking Rows14Part6
+Checking Rows14Part7
+Checking Rows14Part8
+Checking Rows14Part9
+Checking Rows14Part10
+Checking Rows14Part11
+Checking Rows14Part12
+'QueenWitnesses.lower14' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Rows14
