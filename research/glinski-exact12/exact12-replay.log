@@ -1,0 +1,2 @@
+'Q.Twelve.exact12' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Exact12
