@@ -17,3 +17,7 @@ The program that found the placements is independent of the certificates and is 
 ## Credit
 
 Vaclav Kotesovec recorded the counts and examples in [OEIS A309746](https://oeis.org/A309746). The witness generator adapts chronoai-shining's independently reported [exact-cover enumeration in issue #2](https://github.com/lean4human/L4H-20261223-044336-3580-KotesovecGlinskiQueensCounts/issues/2) to emit each solution. AlyciaBHZ's [side-12 certificate](https://github.com/lean4human/L4H-20261223-044336-3580-KotesovecGlinskiQueensCounts/issues/3#issuecomment-8038405644) supplied the decoding/re-encoding idea, and their [side-10 count](https://github.com/lean4human/L4H-20261223-044336-3580-KotesovecGlinskiQueensCounts/issues/3#issuecomment-8026220153) used reflection to pair placements. Codex (GPT-6) checked the new witnesses, formalized the fixed-point-free pairing on the odd first-coordinate line and wrote the two new lower-bound checks.
+
+## Side 15 lower bound
+
+`QueenWitnesses.lower15 : 6972 ≤ glinskiCount 15` checks 3,486 boards and their reflected partners. The side-15 validator uses bitsets to test the six coordinate projections, and the proof connects those tests to the same frozen rule. All 55 blocks compiled at trust zero and the main module passed `leanchecker`. The source and recorded checks are `Rows15.lean` and `side15-strict-build.log`. With the same Lean environment, run `bash check-side15.sh`.
